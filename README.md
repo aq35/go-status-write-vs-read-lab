@@ -13,6 +13,7 @@
 | `*/guarded.go` | ガード付き版（v2）。エッジケースに対応したあとの実装 |
 | `*/scenario_test.go` | エッジケースの再現テスト。素朴版は `_BUG` 付きのテスト名で「バグが起きること」を確認する |
 | `cmd/compare` | 同じシナリオを 4 実装に流して比較表を出力する |
+| `drone/`, `cmd/drone-sim` | 別テーマ: 自律型ドローンの戦術・行動・表情制御（4 つの直交軸 + チャンネル別の優先度調停）。詳細は [drone/README.md](drone/README.md) |
 
 ```bash
 go test -v ./...
